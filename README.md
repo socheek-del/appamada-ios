@@ -20,6 +20,8 @@ A protected release tag archives, signs and exports the build, then uploads to A
 
 ## Implementation order
 
+Use the Mobbin MCP for screen and flow design decisions and cite the references in the design issue or PR. [Shared design research workflow](https://github.com/socheek-del/appamada-web/blob/main/IMPLEMENTATION.md#design-research--web-ios-and-android)
+
 Start in parallel and track pending integrations using the [handoff protocol](https://github.com/socheek-del/appamada-web/blob/main/COORDINATION.md).
 
 1. Start with the [shared runbook](https://github.com/socheek-del/appamada-web/blob/main/IMPLEMENTATION.md). Create the SwiftUI target, English and Burmese String Catalog entries, initial device database migration and unsigned simulator CI. Keep the project buildable on GitHub before store access is available.
