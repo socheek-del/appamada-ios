@@ -1,4 +1,4 @@
-# iOS and iPadOS · dhamma-download-ios
+# Appamāda for iOS and iPadOS · dhamma-download-ios
 
 Build a native SwiftUI app following Apple's Human Interface Guidelines. Organize the repository around Catalog, Library, Reader, Playback and Downloads, with shared persistence and platform adapters. Consume the versioned fixtures from the [catalog contract](https://github.com/socheek-del/dhamma-download-web/blob/main/BLUEPRINT.md). [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
 
@@ -17,3 +17,12 @@ Use native tabs for Browse, Search and Library on compact windows and a sidebar 
 Standard GitHub-hosted macOS runners build with a pinned supported Xcode toolchain and run unit and simulator UI tests. Exercise iPhone compact width and resizable iPad layouts, background transfer completion, media interruptions and offline cold launch. Schedule VoiceOver, audio-route and lock-screen checks on a signed TestFlight build. The workflow requires no local mobile build.
 
 A protected release tag archives, signs and exports the build, then uploads to App Store Connect for TestFlight. Use the owner's team, distribution credentials and App Store Connect API access in a release-only environment. Confirm whether the existing listing and bundle identifier can be reused before setting the identifier. An existing-app upgrade needs a migration check against a previously installed build. Submit the tested build for store review and stage the rollout. [TestFlight](https://developer.apple.com/testflight/)
+
+## Implementation order
+
+1. Start with the [shared runbook](https://github.com/socheek-del/dhamma-download-web/blob/main/IMPLEMENTATION.md). Create the SwiftUI target, English and Burmese String Catalog entries, initial device database migration and unsigned simulator CI. Keep the project buildable on GitHub before store access is available.
+2. Decode pinned fixture data and build the compact and regular navigation flows. Verify browse selection and Library records survive reloads and iPad resizing.
+3. Integrate PDFKit with a staged local-file resolver. Implement file reuse, stable page coordinates, book search and multiple page bookmarks. Verify VoiceOver focus after a jump and after closing the reader.
+4. Integrate AVPlayer and AVKit with one shared playback owner. Handle interruptions and route changes, write resume positions and test restoring a seek when opening a saved track.
+5. Add URLSession background transfers with a stable session identifier and relaunch handoff. Validate a file before updating the database, reconcile orphaned entries and exercise process termination with fixtures in CI.
+6. Test signing in a protected environment and archive on tags. Install a TestFlight build for background audio, interruption recovery, lock-screen commands, VoiceOver and real download lifecycle checks. Confirm whether an update needs a prior-build data migration before release.
