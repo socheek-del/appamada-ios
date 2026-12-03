@@ -1,6 +1,6 @@
-# Appamāda for iOS and iPadOS · dhamma-download-ios
+# Appamāda for iOS and iPadOS · appamada-ios
 
-Build a native SwiftUI app following Apple's Human Interface Guidelines. Organize the repository around Catalog, Library, Reader, Playback and Downloads, with shared persistence and platform adapters. Consume the versioned fixtures from the [catalog contract](https://github.com/socheek-del/dhamma-download-web/blob/main/BLUEPRINT.md). [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+Build a native SwiftUI app following Apple's Human Interface Guidelines. Organize the repository around Catalog, Library, Reader, Playback and Downloads, with shared persistence and platform adapters. Consume the versioned fixtures from the [catalog contract](https://github.com/socheek-del/appamada-web/blob/main/BLUEPRINT.md). [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
 
 ## Experience
 
@@ -20,9 +20,9 @@ A protected release tag archives, signs and exports the build, then uploads to A
 
 ## Implementation order
 
-Start in parallel and track pending integrations using the [handoff protocol](https://github.com/socheek-del/dhamma-download-web/blob/main/COORDINATION.md).
+Start in parallel and track pending integrations using the [handoff protocol](https://github.com/socheek-del/appamada-web/blob/main/COORDINATION.md).
 
-1. Start with the [shared runbook](https://github.com/socheek-del/dhamma-download-web/blob/main/IMPLEMENTATION.md). Create the SwiftUI target, English and Burmese String Catalog entries, initial device database migration and unsigned simulator CI. Keep the project buildable on GitHub before store access is available.
+1. Start with the [shared runbook](https://github.com/socheek-del/appamada-web/blob/main/IMPLEMENTATION.md). Create the SwiftUI target, English and Burmese String Catalog entries, initial device database migration and unsigned simulator CI. Keep the project buildable on GitHub before store access is available.
 2. Decode pinned fixture data and build the compact and regular navigation flows. Verify browse selection and Library records survive reloads and iPad resizing.
 3. Integrate PDFKit with a staged local-file resolver. Implement file reuse, stable page coordinates, book search and multiple page bookmarks. Verify VoiceOver focus after a jump and after closing the reader.
 4. Integrate AVPlayer and AVKit with one shared playback owner. Handle interruptions and route changes, write resume positions and test restoring a seek when opening a saved track.
