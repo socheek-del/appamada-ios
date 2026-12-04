@@ -1,3 +1,4 @@
+import Foundation
 import SwiftData
 
 enum AppamadaSchemaV1: VersionedSchema {
@@ -20,7 +21,13 @@ enum AppamadaMigrationPlan: SchemaMigrationPlan {
 
 extension ModelContainer {
     static func appamada(inMemory: Bool = false) throws -> ModelContainer {
-        try ModelContainer(
+        if !inMemory {
+            try FileManager.default.createDirectory(
+                at: URL.applicationSupportDirectory,
+                withIntermediateDirectories: true
+            )
+        }
+        return try ModelContainer(
             for: Schema(versionedSchema: AppamadaSchemaV1.self),
             migrationPlan: AppamadaMigrationPlan.self,
             configurations: ModelConfiguration(isStoredInMemoryOnly: inMemory)
