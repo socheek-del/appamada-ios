@@ -19,14 +19,14 @@ jobs:
     runs-on: macos-26
     timeout-minutes: 60
     env:
-      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
     steps:
       - uses: actions/checkout@v4
 
       - name: Verify pinned Xcode
         run: |
           if [ ! -d "$DEVELOPER_DIR" ]; then
-            echo "::error::Xcode 27.2 is not installed on this runner image. Installed: $(ls -d /Applications/Xcode*.app | xargs -n1 basename | tr '\n' ' ')"
+            echo "::error::Xcode 26.6 is not installed on this runner image. Installed: $(ls -d /Applications/Xcode*.app | xargs -n1 basename | tr '\n' ' ')"
             exit 1
           fi
           xcodebuild -version
