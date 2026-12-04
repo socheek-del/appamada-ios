@@ -7,3 +7,5 @@ Repository root is appamada-ios. Run ./init.sh from this directory to verify the
 First unfinished feature is list. Implement API list decoding against the shared example and a paged fixture.
 
 Removed the prototype and its build targets. The main workflow runs ./init.sh for this blueprint-only baseline. Application builds resume with the first implementation target.
+
+Added theme and interface language to the blueprint and feature checks. Both await client implementation. Verified the updated backlog with ./init.sh.

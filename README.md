@@ -7,3 +7,5 @@ Embed [PDFKit PDFView](https://developer.apple.com/documentation/pdfkit/pdfview)
 Download opens a document picker for exporting a verified file to Files. Preserve the private cache if the user cancels. Check successful export by evicting the cache and opening the saved PDF from Files.
 
 Run ./init.sh to verify the blueprint baseline. Add a simulator build and tests to CI with the first app target. Verify the shared acceptance journey with a scanned Myanmar book and a text PDF.
+
+Open Settings from Books or the reader to choose System, Light or Dark appearance and System, English or မြန်မာ interface language. Apply preferences immediately and persist them locally for offline use.
