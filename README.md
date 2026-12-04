@@ -2,6 +2,14 @@
 
 Build a native SwiftUI app following Apple's Human Interface Guidelines. Organize the repository around Catalog, Library, Reader, Playback and Downloads, with shared persistence and platform adapters. Consume the versioned fixtures from the [catalog contract](https://github.com/socheek-del/appamada-web/blob/main/BLUEPRINT.md). [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
 
+## Status
+
+Implementation step 1 is scaffolded as a checked-in Xcode project (`Appamada.xcodeproj`) with a SwiftUI app and a shared scheme.
+
+- Written: Browse, Search and Library tabs with a sidebar-adaptable tab view, English and Burmese String Catalog entries, a SwiftData schema v1 with a migration plan, and Swift Testing coverage for bookmarks outliving a withdrawn catalog item and resume positions keyed by revision. Unsigned simulator CI builds and runs the tests on a GitHub macOS runner.
+- Provisional: bundle identifier `org.appamada.ios`, iOS 18 minimum, and Burmese strings marked `needs_review` pending reviewer sign-off.
+- Pending: a first hosted CI run, an app icon, and Mobbin research before design sign-off.
+
 ## Experience
 
 Use native tabs for Browse, Search and Library on compact windows and a sidebar with a detail view where space permits. A mini-player above navigation opens Now Playing. In the reader, keep a page indicator, bookmark toggle and contents/bookmarks sheet accessible with VoiceOver. Adapt to iPad window resizing, portrait, landscape, Dynamic Type and safe areas. Keep focus on the selected page or control through transitions.

@@ -1,0 +1,86 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Browse" : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ကြည့်ရှုရန်"
+          }
+        }
+      }
+    },
+    "Downloads, bookmarks and items in progress appear here." : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဒေါင်းလုဒ်များ၊ စာမျက်နှာမှတ်များနှင့် ဆက်ဖတ်ရန် ပစ္စည်းများကို ဤနေရာတွင် ပြပါမည်။"
+          }
+        }
+      }
+    },
+    "Library" : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "စာကြည့်တိုက်"
+          }
+        }
+      }
+    },
+    "Nothing saved yet" : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သိမ်းထားသည့် အရာ မရှိသေးပါ"
+          }
+        }
+      }
+    },
+    "No catalog yet" : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "စာရင်း မရှိသေးပါ"
+          }
+        }
+      }
+    },
+    "Published teachers, series and books will appear here." : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ထုတ်ဝေထားသော ဆရာများ၊ စီးရီးများနှင့် စာအုပ်များကို ဤနေရာတွင် ပြပါမည်။"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ရှာဖွေရန်"
+          }
+        }
+      }
+    },
+    "Search by title, teacher or alias" : {
+      "localizations" : {
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ခေါင်းစဉ်၊ ဆရာ သို့မဟုတ် အခြားအမည်ဖြင့် ရှာပါ"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
