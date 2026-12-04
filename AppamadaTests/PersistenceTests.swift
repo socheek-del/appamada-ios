@@ -5,8 +5,15 @@ import Testing
 
 @MainActor
 struct PersistenceTests {
+    // A temporary container trapped on first use in CI, so hold it for the test's lifetime.
+    let container: ModelContainer
+
+    init() throws {
+        container = try ModelContainer.appamada(inMemory: true)
+    }
+
     @Test func bookmarksOutliveWithdrawnCatalogItem() throws {
-        let context = try ModelContainer.appamada(inMemory: true).mainContext
+        let context = container.mainContext
         context.insert(
             CatalogItem(
                 itemId: "item-1",
@@ -40,7 +47,7 @@ struct PersistenceTests {
     }
 
     @Test func resumePositionIsKeyedByRevision() throws {
-        let context = try ModelContainer.appamada(inMemory: true).mainContext
+        let context = container.mainContext
         context.insert(ResumePosition(assetId: "asset-1", revision: "r1", pageIndex: 3, updatedAt: .now))
         context.insert(ResumePosition(assetId: "asset-1", revision: "r2", pageIndex: 9, updatedAt: .now))
         try context.save()
